@@ -11,8 +11,8 @@
 class Apolloshell < Formula
   desc "Caelestia-inspired desktop shell for macOS: sidebar dock, launcher, dashboard"
   homepage "https://github.com/Silvertree2010/ApolloShell"
-  url "https://github.com/Silvertree2010/ApolloShell/archive/refs/tags/v0.1.9.2.tar.gz"
-  sha256 "38540fc3efeefddb48cd12f1526c3d2d117a82d620d675e4c1924f734ac898d0"
+  url "https://github.com/Silvertree2010/ApolloShell/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "85dd99355e3bb0ff223195cc5b1bdc8236f73782faf40d4ea8590d30e4dc8955"
   license "AGPL-3.0-only"
   head "https://github.com/Silvertree2010/ApolloShell.git", branch: "main"
 
